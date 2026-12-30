@@ -1,16 +1,18 @@
-# 子期 · ZIQI
+# ZIQI Vibo
 
 **[Download ZIQI.zip](https://github.com/BEIzzI-awa/ziqi/releases/latest/download/ZIQI.zip)**　·　[中文说明](README.zh-CN.md)　·　[See the sample](demo/END-CARD.md)
 
-零散的想法，照常说。子期结合前文理清要求，Codex 在同一轮交付。你不用先写提示词，也不用再发一遍。
+零散的想法，照常说。ZIQI Vibo 结合前文理清要求，Codex 在同一轮交付。你不用先写提示词，也不用再发一遍。
 
-**Say it as it comes to you.** ZIQI uses the conversation and the work in view to make sense of a rough note. Codex delivers the result in the same turn, with no prompt to polish or send back.
+**Say it as it comes to you.** ZIQI Vibo uses the conversation and the work in view to make sense of a rough note. Codex delivers the result in the same turn, with no prompt to polish or send back.
 
 One Codex skill for English and Chinese.
 
-## Why ZIQI?
+## Why ZIQI Vibo?
 
-In a Chinese legend, [Zhong Ziqi](https://wlt.hubei.gov.cn/bmdt/ztzl/zshb/201911/t20191121_1363605.shtml) heard the mountains and rivers Boya pictured as he played the qin. He understood what his friend meant through the music. We want talking to Codex to feel that natural, even when your thoughts are still taking shape. You shouldn’t have to turn them into a perfect prompt first.
+In a Chinese legend, [Zhong Ziqi](https://wlt.hubei.gov.cn/bmdt/ztzl/zshb/201911/t20191121_1363605.shtml) heard the mountains and rivers Boya pictured as he played the qin, a traditional Chinese zither. That’s the kind of listener we had in mind.
+
+**Vibo** brings together *voice* and *vibe*. Say what comes to mind, even mid-thought. ZIQI Vibo uses the conversation to work out what you mean so Codex can act on it.
 
 ## Try one spoken edit
 
@@ -32,7 +34,7 @@ This is a writing and timing exercise. There are no audio or video files in the 
 
 **With Codex** — Open your destination project, point Codex to the extracted ZIQI folder and ask once.
 
-> Install ZIQI from this folder in the current project only. Stop if a skill named voice-intent already exists. Review manage.py, install and verify the skill. Leave existing project rules and personal settings alone.
+> Install ZIQI Vibo from this folder in the current project only. Stop if a skill named voice-intent already exists. Review manage.py, install and verify the skill. Leave existing project rules and personal settings alone.
 
 **By hand** — The [skill](skills/voice-intent/) keeps its original ID, `voice-intent`, for compatibility. The repository holds it under `skills/voice-intent/`. The trial ZIP uses `.agents/skills/voice-intent/`. Copy just that folder into the project's `.agents/skills/` if the name is free. Show hidden folders if needed. No Python is required to try the demo or copy the skill.
 
@@ -45,7 +47,7 @@ python manage.py verify "path/to/project"
 
 Keep the kit for removal. The helper adds the two skill files and a receipt at `.agents/.voice-intent-install`. It checks common local paths for conflicts and verifies an existing installation before making changes. Check the Codex skills list for duplicates from other sources.
 
-**Check it** — Open a new chat in the project and look for **子期 · ZIQI**. Restart Codex if the list is stale. To invoke it deliberately, select the skill in the same message or use `$voice-intent` where supported.
+**Check it** — Open a new chat in the project and look for `voice-intent`. The v0.1.0 download lists ZIQI Vibo under its original display name, **子期 · ZIQI**. Restart Codex if the list is stale. To invoke it deliberately, select the skill in the same message or use `$voice-intent` where supported.
 
 ## When does it run?
 
@@ -53,7 +55,7 @@ Keep the kit for removal. The helper adds the two skill files and a receipt at `
 - **A standard install** leaves project and personal instructions alone. Codex can select the skill by meaning. Automatic selection depends on the client, available context and model. A transcription can be indistinguishable from typed text.
 - **Optional project rule** — If you want the same voice behavior, review the trial rule. Append only the block between `<!-- voice-intent:begin -->` and `<!-- voice-intent:end -->`, including the markers, to your project's `AGENTS.md`. Keep existing content. Skip this if the block exists, rules conflict or `AGENTS.override.md` takes precedence. Start a new chat. Shared project rules affect other contributors.
 
-ZIQI works with the transcript Codex receives. It leaves the original text intact and adds no separate account, recording service or background process. Codex handles speech and model access as usual. Requests for discussion, a draft or exact wording keep that scope. The skill grants no new permissions.
+ZIQI Vibo works with the transcript Codex receives. It leaves the original text intact and adds no separate account, recording service or background process. Codex handles speech and model access as usual. Requests for discussion, a draft or exact wording keep that scope. The skill grants no new permissions.
 
 ## Remove it
 
