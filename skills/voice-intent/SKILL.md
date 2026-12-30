@@ -1,9 +1,9 @@
 ---
 name: voice-intent
-description: 子期 · ZIQI。中英文口述、听写，结合前文同轮交付。For dictation, spoken revisions and realtime_delegation with input. Skip typed tasks and quotes. Resolve incomplete Chinese or English speech against visible context, including revisions and transcript tails. Deliver the result once. 适用于实时语音交接、收尾和跨轮口述，保留未撤销的限制。跳过普通文字和引用。
+description: ZIQI Vibo。中英文口述、听写，结合前文同轮交付。For dictation, spoken revisions and realtime_delegation with input. Skip typed tasks and quotes. Resolve incomplete Chinese or English speech against visible context, including revisions and transcript tails. Deliver the result once. 适用于实时语音交接、收尾和跨轮口述，保留未撤销的限制。跳过普通文字和引用。
 ---
 
-# 子期 · ZIQI
+# ZIQI Vibo
 
 Handle clear requests directly. For complex speech, silently compose the prompt the user would have written with time to think. Execute it once in this turn. Leave the transcript intact. Do not refill the composer, resubmit, display intermediate prompts or add routine confirmation. Interpretation alone needs no extra tools or agents.
 

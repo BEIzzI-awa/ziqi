@@ -1,4 +1,4 @@
-"""子期 · ZIQI. Optional project-only installer. Run with Python 3.9+ from the unpacked kit."""
+"""ZIQI Vibo. Optional project-only installer. Run with Python 3.9+ from the unpacked kit."""
 
 import argparse
 import hashlib
@@ -89,7 +89,7 @@ def main():
                 out.write(data)
         with mark.open("xb") as out:
             out.write(receipt)
-        print("Installed ZIQI in this project only. Keep this kit for verification and removal.")
+        print("Installed ZIQI Vibo in this project only. Keep this kit for verification and removal.")
         return
 
     check(inspect(dest, True), "No project installation found.")
@@ -105,13 +105,13 @@ def main():
         (dest / "agents").rmdir()
         dest.rmdir()
         mark.unlink()
-        print("Removed this project installation of ZIQI. Shared folders and project rules were left in place.")
+        print("Removed this project installation of ZIQI Vibo. Shared folders and project rules were left in place.")
     else:
-        print("This version of ZIQI is already installed and matches both files.")
+        print("This version of ZIQI Vibo is already installed and matches both files.")
 
 
 if __name__ == "__main__":
     try:
         main()
     except (OSError, ValueError) as exc:
-        sys.exit(f"ZIQI — {exc}")
+        sys.exit(f"ZIQI Vibo — {exc}")

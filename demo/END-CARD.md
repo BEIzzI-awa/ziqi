@@ -1,4 +1,4 @@
-# 子期 · ZIQI
+# ZIQI Vibo
 
 ## 片尾初稿
 

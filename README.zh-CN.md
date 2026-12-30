@@ -1,6 +1,6 @@
 # ZIQI Vibo
 
-**[直接下载 ZIQI.zip](https://github.com/BEIzzI-awa/ziqi/releases/latest/download/ZIQI.zip)**　·　[English](README.md)　·　[看片尾初稿](demo/END-CARD.md)
+**[直接下载 ZIQI-Vibo.zip](https://github.com/BEIzzI-awa/ziqi/releases/latest/download/ZIQI-Vibo.zip)**　·　[English](README.md)　·　[看片尾初稿](demo/END-CARD.md)
 
 **零散的想法，照常说。** ZIQI Vibo 结合你和 Codex 的前文与手上的作品，理清想改的地方。Codex 在同一轮交付，你不用先写提示词，也不用再发一遍。
 
@@ -14,7 +14,7 @@
 
 ## 试一句，改片尾
 
-1. 下载并解压 **ZIQI.zip**。在支持本地技能和语音或听写的 Codex 里，打开含本说明的 **ZIQI** 文件夹，新建对话。若已装过 `voice-intent`，请避免同时加载两份。
+1. 下载并解压 **ZIQI-Vibo.zip**。在支持本地技能和语音或听写的 Codex 里，打开含本说明的 **ZIQI Vibo** 文件夹，新建对话。若已装过 `voice-intent`，请避免同时加载两份。
 2. [试用初稿](demo/END-CARD.md)是一支 12 秒产品短片的片尾，前 9 秒已定，最后一下琴音在 11.5 秒。初稿还写着「我们还在尝试一种新方式，也许能让你把想法说给 AI 听……」。
 3. 直接说下面这句。若客户端需要手动提交，只提交一次。
 
@@ -29,11 +29,13 @@
 
 ## 用到自己的项目里
 
-**请 Codex 帮你装**　在 Codex 里打开目标项目，指明解压后的 ZIQI 目录，再说或粘贴下面这句。
+**请 Codex 帮你装**　在 Codex 里打开目标项目，指明解压后的 ZIQI Vibo 目录，再说或粘贴下面这句。
 
 > 请把这个目录里的 ZIQI Vibo 只装到当前项目。先查有没有同名技能 voice-intent，有就停。检查 manage.py 后安装并验证，保留项目规则和个人设置。
 
 **手动复制**　为兼容已有安装，[技能](skills/voice-intent/)的内部标识沿用 `voice-intent`。仓库里是 `skills/voice-intent/`，解压包里是 `.agents/skills/voice-intent/`。确认没有同名技能后，只将这个文件夹复制到目标项目的 `.agents/skills/` 下。必要时开启显示隐藏文件。打开试用包和手动复制都无需 Python。
+
+**更新已有项目**　如果之前用脚本安装，请先保留个人修改，用原安装包验证并卸载旧版，再安装新版。手动安装的用户请先备份原技能文件夹。
 
 **可选命令行**　在解压目录执行下面两行，将示例路径换成已有项目的目录。需要 Python 3.9 或以上版本，部分系统的命令叫 `python3`。
 
@@ -44,7 +46,7 @@ python manage.py verify "目标项目路径"
 
 请保留这份解压包。脚本只添加两个技能文件和 `.agents/.voice-intent-install` 安装记录。重复安装会核对已装文件。脚本检查常见本地路径，其他来源的同名项请同时查看 Codex 技能列表。
 
-**验证**　在目标项目里新建对话，查找 `voice-intent`。v0.1.0 安装包里，ZIQI Vibo 仍显示为原名 **子期 · ZIQI**。列表未刷新时重启 Codex。如需明确调用一次，可在同一条消息里点选技能，或在支持的客户端输入 `$voice-intent` 后接任务。
+**验证**　在目标项目里新建对话，查找 **ZIQI Vibo**（技能标识为 `voice-intent`）。列表未刷新时重启 Codex。如需明确调用一次，可在同一条消息里点选技能，或在支持的客户端输入 `$voice-intent` 后接任务。
 
 ## 什么时候会自动使用
 

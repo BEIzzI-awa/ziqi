@@ -1,6 +1,6 @@
 # ZIQI Vibo
 
-**[Download ZIQI.zip](https://github.com/BEIzzI-awa/ziqi/releases/latest/download/ZIQI.zip)**　·　[中文说明](README.zh-CN.md)　·　[See the sample](demo/END-CARD.md)
+**[Download ZIQI-Vibo.zip](https://github.com/BEIzzI-awa/ziqi/releases/latest/download/ZIQI-Vibo.zip)**　·　[中文说明](README.zh-CN.md)　·　[See the sample](demo/END-CARD.md)
 
 零散的想法，照常说。ZIQI Vibo 结合前文理清要求，Codex 在同一轮交付。你不用先写提示词，也不用再发一遍。
 
@@ -16,7 +16,7 @@ In a Chinese legend, [Zhong Ziqi](https://wlt.hubei.gov.cn/bmdt/ztzl/zshb/201911
 
 ## Try one spoken edit
 
-1. Download and extract **ZIQI.zip**. In Codex, open the **ZIQI** folder containing this README and start a new chat. Use a client with local skills and voice or dictation. If you already have `voice-intent` installed, avoid loading a second copy.
+1. Download and extract **ZIQI-Vibo.zip**. In Codex, open the **ZIQI Vibo** folder containing this README and start a new chat. Use a client with local skills and voice or dictation. If you already have `voice-intent` installed, avoid loading a second copy.
 2. The [sample draft](demo/END-CARD.md) is the ending of a 12-second product film. The first nine seconds are locked. The last piano note lands at 11.5 seconds. The current line starts with “We’re exploring a way for you to tell AI what you have in mind…”
 3. Say this and submit once if your client requires it.
 
@@ -32,11 +32,13 @@ This is a writing and timing exercise. There are no audio or video files in the 
 
 ## Use it in your own project
 
-**With Codex** — Open your destination project, point Codex to the extracted ZIQI folder and ask once.
+**With Codex** — Open your destination project, point Codex to the extracted ZIQI Vibo folder and ask once.
 
 > Install ZIQI Vibo from this folder in the current project only. Stop if a skill named voice-intent already exists. Review manage.py, install and verify the skill. Leave existing project rules and personal settings alone.
 
 **By hand** — The [skill](skills/voice-intent/) keeps its original ID, `voice-intent`, for compatibility. The repository holds it under `skills/voice-intent/`. The trial ZIP uses `.agents/skills/voice-intent/`. Copy just that folder into the project's `.agents/skills/` if the name is free. Show hidden folders if needed. No Python is required to try the demo or copy the skill.
+
+**Updating an existing project** — If you installed with the helper, use the original kit to verify and uninstall that copy before installing this one. Keep any edits you made. For a manual install, back up the existing skill folder first.
 
 **Optional helper** — Run these commands from the extracted kit with Python 3.9 or later. Replace the sample path with the path to an existing project. On some systems use `python3`.
 
@@ -47,7 +49,7 @@ python manage.py verify "path/to/project"
 
 Keep the kit for removal. The helper adds the two skill files and a receipt at `.agents/.voice-intent-install`. It checks common local paths for conflicts and verifies an existing installation before making changes. Check the Codex skills list for duplicates from other sources.
 
-**Check it** — Open a new chat in the project and look for `voice-intent`. The v0.1.0 download lists ZIQI Vibo under its original display name, **子期 · ZIQI**. Restart Codex if the list is stale. To invoke it deliberately, select the skill in the same message or use `$voice-intent` where supported.
+**Check it** — Open a new chat in the project and look for **ZIQI Vibo** (skill ID `voice-intent`). Restart Codex if the list is stale. To invoke it deliberately, select the skill in the same message or use `$voice-intent` where supported.
 
 ## When does it run?
 
